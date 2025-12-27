@@ -1,0 +1,46 @@
+# ============================================
+# TOLL MANAGEMENT SYSTEM - APPLICATION CONFIG
+# ============================================
+
+spring:
+  application:
+    name: toll-management-system
+  
+  # Database Configuration
+  datasource:
+    url: jdbc:mysql://localhost:3306/toll_management_db?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:root}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  
+  # JPA/Hibernate Configuration
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
+        format_sql: true
+
+# Server Configuration
+server:
+  port: ${SERVER_PORT:8080}
+
+# OpenAI API Configuration
+# Store API key in environment variable for security: OPENAI_API_KEY=sk-...
+openai:
+  api:
+    key: ${OPENAI_API_KEY:your-openai-api-key-here}
+    model: ${OPENAI_MODEL:gpt-3.5-turbo}
+    timeout: ${OPENAI_TIMEOUT:60}
+    max-tokens: ${OPENAI_MAX_TOKENS:500}
+
+# Logging Configuration
+logging:
+  level:
+    root: INFO
+    com.example.tollmanagement: DEBUG
+    org.springframework.web: INFO
+    org.hibernate.SQL: ${SQL_LOGGING:false}
+

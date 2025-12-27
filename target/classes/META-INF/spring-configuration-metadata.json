@@ -1,0 +1,36 @@
+{
+  "groups": [
+    {
+      "name": "openai.api",
+      "type": "com.example.tollmanagement.config.OpenAiConfig",
+      "sourceType": "com.example.tollmanagement.config.OpenAiConfig"
+    }
+  ],
+  "properties": [
+    {
+      "name": "openai.api.key",
+      "type": "java.lang.String",
+      "description": "OpenAI API key - MUST be set via environment variable for security Example: export OPENAI_API_KEY=sk-...",
+      "sourceType": "com.example.tollmanagement.config.OpenAiConfig"
+    },
+    {
+      "name": "openai.api.max-tokens",
+      "type": "java.lang.Integer",
+      "description": "Maximum tokens in response",
+      "sourceType": "com.example.tollmanagement.config.OpenAiConfig"
+    },
+    {
+      "name": "openai.api.model",
+      "type": "java.lang.String",
+      "description": "OpenAI model to use for text generation Options: gpt-3.5-turbo, gpt-4, etc.",
+      "sourceType": "com.example.tollmanagement.config.OpenAiConfig"
+    },
+    {
+      "name": "openai.api.timeout",
+      "type": "java.lang.Integer",
+      "description": "Request timeout in seconds",
+      "sourceType": "com.example.tollmanagement.config.OpenAiConfig"
+    }
+  ],
+  "hints": []
+}
